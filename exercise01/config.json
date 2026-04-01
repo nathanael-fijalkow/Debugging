@@ -1,0 +1,8 @@
+{
+  "title": "Exercise 01 - Linear Regression: Gradient Descent",
+  "description": "Fix the three bugs in exercise.py by modifying at most 3 lines.",
+  "max_line_changes": 3,
+  "metric": "Test MSE",
+  "metric_direction": "lower_is_better",
+  "pass_metric_threshold": 5.0
+}
