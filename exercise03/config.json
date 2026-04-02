@@ -4,5 +4,5 @@
   "max_line_changes": 3,
   "metric": "Test MSE",
   "metric_direction": "lower_is_better",
-  "pass_metric_threshold": 1.0
+  "pass_metric_threshold": 0.7
 }

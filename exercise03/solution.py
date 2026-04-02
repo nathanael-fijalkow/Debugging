@@ -37,7 +37,7 @@ class SelfAttention(nn.Module):
         V = self.W_V(X)
         scores = Q @ K.transpose(-2, -1) / math.sqrt(self.d_k)
         attn   = torch.softmax(scores, dim=-1)
-        out    = X + attn @ V
+        out    = attn @ V
         return out
 
 

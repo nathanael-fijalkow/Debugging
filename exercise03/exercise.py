@@ -34,7 +34,7 @@ class SelfAttention(nn.Module):
     def forward(self, X):
         Q = self.W_Q(X)
         K = self.W_K(X)
-        V = self.W_V(X)
+        V = X
         scores = Q @ K.transpose(-2, -1) / self.d_k
         attn   = torch.softmax(scores, dim=0)
         out    = attn @ V
